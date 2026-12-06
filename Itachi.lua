@@ -2052,6 +2052,7 @@ local ESPState = {
 
 local ESPControls = {}
 
+
 --==================================================
 -- ESP ALL | CHAVE GERAL
 --==================================================
@@ -2066,7 +2067,7 @@ end)
 -- ESP | INFORMAÇÕES
 --==================================================
 
-ESPSection("ESP")
+-- ESPSection("ESP") REMOVIDO
 
 local espName
 local espHealth
@@ -2074,12 +2075,10 @@ local espHealth3D
 local espDistance
 
 ESPControls.MasterESP = ESPToggle("ESP", function(active)
-
     espName.SetVisible(active)
     espHealth.SetVisible(active)
     espHealth3D.SetVisible(active)
     espDistance.SetVisible(active)
-
 end)
 
 espName = ESPToggle("Nome", function(active)
@@ -2107,7 +2106,7 @@ espDistance.SetVisible(false)
 -- BOX
 --==================================================
 
-ESPSection("BOX")
+-- ESPSection("BOX") REMOVIDO
 
 local box2D
 local box3D
@@ -2115,12 +2114,10 @@ local box3DV2
 local boxCorners
 
 ESPControls.MasterBox = ESPToggle("BOX", function(active)
-
     box2D.SetVisible(active)
     box3D.SetVisible(active)
     box3DV2.SetVisible(active)
     boxCorners.SetVisible(active)
-
 end)
 
 box2D = ESPToggle("Box 2D", function(active)
@@ -2161,6 +2158,7 @@ end)
 ESPControls.Radar = ESPToggle("Radar", function(active)
     ESPState.Radar = active
 end)
+
 
 --==================================================
 -- MODO LEGIT
